@@ -1,0 +1,11 @@
+.pio/
+.vscode/
+*.bin
+*.elf
+*.o
+*.a
+__pycache__/
+*.pyc
+.DS_Store
+wifi_config.json
+.env
